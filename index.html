@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Nirvana - Restaurant & Lounge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <!-- <style>
+       
+    </style> -->
+</head>
+<body>
+
+    <!-- TICKER MESSAGE DÉROULANT -->
+    <div class="ticker-bar">
+        <div class="ticker-track">
+            <span class="ticker-item"><i class="fas fa-microphone-lines"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+            <span class="ticker-item"><i class="fas fa-glass-cheers"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+            <span class="ticker-item"><i class="fas fa-music"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+            <span class="ticker-item"><i class="fas fa-star"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+            <span class="ticker-item"><i class="fas fa-microphone-lines"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+            <span class="ticker-item"><i class="fas fa-glass-cheers"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+            <span class="ticker-item"><i class="fas fa-music"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+            <span class="ticker-item"><i class="fas fa-star"></i> Karaoké spécial vendredi, une consommation offerte</span>
+            <span class="ticker-separator">◆</span>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <img src="logo02.png" alt="Le Nirvana" class="nav-logo">
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="nav-menu" id="navMenu">
+            <a href="#accueil"><i class="fas fa-home"></i> Accueil</a>
+            <a href="#espaces"><i class="fas fa-chair"></i> Nos espaces</a>
+            <a href="#specialites"><i class="fas fa-utensils"></i> Nos spécialités</a>
+            <a href="#galerie"><i class="fas fa-images"></i> Galerie</a>
+            <a href="#programme"><i class="fas fa-calendar"></i> Programme</a>
+            <a href="#evenements"><i class="fas fa-star"></i> Événements</a>
+            <a href="#avis"><i class="fas fa-comment"></i> Avis clients</a>
+            <a href="#contact"><i class="fas fa-map-marker-alt"></i> Contact</a>
+        </div>
+        <div class="nav-overlay" id="navOverlay"></div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="accueil">
+        <!-- Background Slideshow -->
+        <div class="hero-slides">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1920&q=80');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1920&q=80');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1920&q=80');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1530103862676-de3c9a59aa38?w=1920&q=80');"></div>
+            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=1920&q=80');"></div>
+        </div>
+
+        <!-- Flou dégradé -->
+        <div class="hero-blur-overlay"></div>
+
+        <!-- Content -->
+        <div class="hero-content">
+            <span class="hero-label">Restaurant & Lounge — Fidjrossè</span>
+            <h1 class="hero-title">État de <em>sérénité</em> totale</h1>
+            <p class="hero-subtitle">
+                Restaurant, salons privés, karaoké, brunch, événements et instants de partage à Fidjrossè.
+            </p>
+            <div class="btn-group">
+                <a href="https://wa.me/2290163020202" class="btn btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Réserver
+                </a>
+                <a href="#specialites" class="btn btn-outline">
+                    <i class="fas fa-utensils"></i> Voir le menu
+                </a>
+            </div>
+
+            <!-- Diaporama texte -->
+            <div class="hero-slider">
+                <p class="hero-slider-text" id="sliderText">État de sérénité totale</p>
+                <div class="hero-dots" id="heroDots">
+                    <button class="hero-dot active" data-index="0" aria-label="Slide 1"></button>
+                    <button class="hero-dot" data-index="1" aria-label="Slide 2"></button>
+                    <button class="hero-dot" data-index="2" aria-label="Slide 3"></button>
+                    <button class="hero-dot" data-index="3" aria-label="Slide 4"></button>
+                    <button class="hero-dot" data-index="4" aria-label="Slide 5"></button>
+                    <button class="hero-dot" data-index="5" aria-label="Slide 6"></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <span>Découvrir</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+    <!-- SECTION NOS ESPACES -->
+    <section class="spaces-section" id="espaces">
+        <!-- TEXTE EN V -->
+        <div class="v-text-container">
+            <span class="v-label">Bienvenue</span>
+            <h2 class="v-title-left">Au cœur du <em>Nirvana</em></h2>
+            <p class="v-subtitle-right">
+                Un lieu où les saveurs du Bénin rencontrent les inspirations d'ailleurs, dans un cadre élégant, chaleureux et convivial.
+            </p>
+            <p class="v-welcome">
+                Découvrez nos trois espaces pensés pour chaque moment de votre vie — du déjeuner d'affaires à la soirée entre amis.
+            </p>
+        </div>
+
+        <!-- SLIDER ESPACES -->
+        <div class="slider-container">
+            <div class="slider-wrapper" id="sliderWrapper">
+<!-- Card 1: Salle principale -->
+<div class="space-card" data-index="0" onclick="toggleExpand(this)">
+    <div class="space-card-image-wrap">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Salle principale" class="space-card-image">
+        <span class="space-card-badge">Principal</span>
+    </div>
+    <div class="space-card-body">
+        <h3 class="space-card-title">Salle principale</h3>
+        <p class="space-card-short">Un espace agréable pour vos repas en famille, entre amis ou pour vos déjeuners d'affaires.</p>
+        <div class="space-card-full">
+            <p>Ambiance chaleureuse et service attentif. Capacité jusqu'à 40 personnes avec possibilité de configuration modulable selon vos besoins.</p>
+        </div>
+        <div class="space-features">
+            <span class="feature-item"><i class="fas fa-users"></i> 40 pers</span>
+            <span class="feature-item"><i class="fas fa-snowflake"></i> Clim</span>
+            <span class="feature-item"><i class="fas fa-wifi"></i> WiFi</span>
+        </div>
+        <button class="space-card-btn" onclick="event.stopPropagation(); openModal('Salle principale')">
+            <i class="fas fa-calendar-check"></i> Réserver cet espace
+        </button>
+    </div>
+</div>
+
+<!-- Card 2: Salons privés -->
+<div class="space-card" data-index="1" onclick="toggleExpand(this)">
+    <div class="space-card-image-wrap">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Salons privés" class="space-card-image">
+        <span class="space-card-badge">Privé</span>
+    </div>
+    <div class="space-card-body">
+        <h3 class="space-card-title">Salons privés</h3>
+        <p class="space-card-short">Des espaces intimistes pour vos réunions, dîners privés et moments privilégiés.</p>
+        <div class="space-card-full">
+            <p>Réservation recommandée. Parfait pour les repas d'affaires, anniversaires intimes ou célébrations familiales. Service dédié et discrétion assurée.</p>
+        </div>
+        <div class="space-features">
+            <span class="feature-item"><i class="fas fa-users"></i> 15 pers</span>
+            <span class="feature-item"><i class="fas fa-lock"></i> Privé</span>
+            <span class="feature-item"><i class="fas fa-microphone"></i> Karaoké</span>
+        </div>
+        <button class="space-card-btn" onclick="event.stopPropagation(); openModal('Salons privés')">
+            <i class="fas fa-calendar-check"></i> Réserver cet espace
+        </button>
+    </div>
+</div>
+
+<!-- Card 3: Cadre extérieur -->
+<div class="space-card" data-index="2" onclick="toggleExpand(this)">
+    <div class="space-card-image-wrap">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80" alt="Cadre extérieur" class="space-card-image">
+        <span class="space-card-badge">Extérieur</span>
+    </div>
+    <div class="space-card-body">
+        <h3 class="space-card-title">Cadre extérieur</h3>
+        <p class="space-card-short">Un environnement accueillant pour vos soirées, animations et événements.</p>
+        <div class="space-card-full">
+            <p>Jusqu'à 100 personnes. Idéal pour les mariages, anniversaires, soirées corporate et événements en plein air. Structure gonflable et animations disponibles.</p>
+        </div>
+        <div class="space-features">
+            <span class="feature-item"><i class="fas fa-users"></i> 100 pers</span>
+            <span class="feature-item"><i class="fas fa-tree"></i> Jardin</span>
+            <span class="feature-item"><i class="fas fa-party-horn"></i> Événements</span>
+        </div>
+        <button class="space-card-btn" onclick="event.stopPropagation(); openModal('Cadre extérieur')">
+            <i class="fas fa-calendar-check"></i> Réserver cet espace
+        </button>
+    </div>
+</div>
+            </div>
+
+            <div class="slider-hint">
+                <i class="fas fa-hand-pointer"></i> Glissez pour découvrir
+            </div>
+
+            <div class="slider-dots" id="sliderDots">
+                <button class="slider-dot active" data-index="0" aria-label="Slide 1"></button>
+                <button class="slider-dot" data-index="1" aria-label="Slide 2"></button>
+                <button class="slider-dot" data-index="2" aria-label="Slide 3"></button>
+            </div>
+        </div>
+    </section>
+
+        <!-- MODAL DE RÉSERVATION -->
+    <div class="modal-overlay" id="reservationModal">
+        <div class="modal-container">
+            <button class="modal-close" onclick="closeModal()" aria-label="Fermer">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <h2 class="modal-title">Réserver votre espace</h2>
+            <p class="modal-subtitle">Remplissez le formulaire et nous vous contacterons dans les plus brefs délais.</p>
+
+            <form class="modal-form" id="reservationForm" onsubmit="submitReservation(event)">
+                <!-- Espace sélectionné (champ caché) -->
+                <input type="hidden" id="selectedSpace" name="espace">
+
+                <!-- Nom complet -->
+                <div class="form-group">
+                    <label for="fullName">Nom complet <span class="required">*</span></label>
+                    <input type="text" id="fullName" name="nom" placeholder="Votre nom et prénom" required>
+                </div>
+
+                <!-- WhatsApp -->
+                <div class="form-group">
+                    <label for="whatsapp">Numéro WhatsApp <span class="required">*</span></label>
+                    <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ex: 01 63 02 02 02" required>
+                </div>
+
+                <!-- Date et Heure -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dateReservation">Date <span class="required">*</span></label>
+                        <input type="date" id="dateReservation" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="timeReservation">Heure <span class="required">*</span></label>
+                        <input type="time" id="timeReservation" name="heure" required>
+                    </div>
+                </div>
+
+                <!-- Type d'événement -->
+                <div class="form-group">
+                    <label for="eventType">Type d'événement <span class="required">*</span></label>
+                    <select id="eventType" name="type_evenement" required>
+                        <option value="">Sélectionnez...</option>
+                        <option value="Dîner en famille">Dîner en famille</option>
+                        <option value="Déjeuner d'affaires">Déjeuner d'affaires</option>
+                        <option value="Anniversaire">Anniversaire</option>
+                        <option value="Mariage">Mariage</option>
+                        <option value="Soirée entre amis">Soirée entre amis</option>
+                        <option value="Karaoké">Karaoké</option>
+                        <option value="Brunch">Brunch</option>
+                        <option value="Autre">Autre</option>
+                    </select>
+                </div>
+
+                <!-- Nombre de personnes -->
+                <div class="form-group">
+                    <label for="nbPersonnes">Nombre de personnes <span class="required">*</span></label>
+                    <input type="number" id="nbPersonnes" name="nb_personnes" placeholder="Ex: 10" min="1" max="100" required>
+                </div>
+
+                <button type="submit" class="form-submit-btn">
+                    <i class="fab fa-whatsapp"></i> Envoyer la réservation
+                </button>
+            </form>
+        </div>
+    </div>
+        <!-- SECTION NOS SPECIALITES -->
+    <section class="menu-section" id="specialites">
+        <div class="section-header">
+            <span class="section-label">La carte</span>
+            <h2 class="section-title">Nos <em>specialites</em></h2>
+            <p class="section-subtitle">Decouvrez nos entrees, plats beninois, grillades, desserts et inspirations d'ailleurs.</p>
+        </div>
+
+        <div class="categories-grid" id="categoriesGrid">
+            <!-- ENTREES -->
+            <div class="category-card" data-category="entrees" onclick="toggleCategory(this)">
+                <div class="category-header">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Entrees" class="category-image">
+                    <div class="category-overlay">
+                        <span class="category-number">01</span>
+                        <h3 class="category-name">Entrees</h3>
+                        <span class="category-count">6 plats</span>
+                    </div>
+                    <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="dishes-container">
+                    <div class="dishes-grid">
+                                                <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&q=80" alt="Beignets" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Nems à la viande</span>
+                                    <span class="dish-price">4 000 F</span>
+                                </div>
+                                <p class="dish-desc">Délicieux rouleaux croustillants garnis de viande savoureuse</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=200&q=80" alt="Beignets" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Beignets de crevettes croustillants </span>
+                                    <span class="dish-price">4 000 F</span>
+                                </div>
+                                <p class="dish-desc">Délices de la mer enrobés d’une pâte dorée</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=200&q=80" alt="Samoussas" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Samoussas aux viandes épicées</span>
+                                    <span class="dish-price">4 000 F</span>
+                                </div>
+                                <p class="dish-desc">Chaussons croustillants farcis de viande relevée</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=200&q=80" alt="Nems" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Soupe piquante de viande aux légumes frais</span>
+                                    <span class="dish-price">5 000 F</span>
+                                </div>
+                                <p class="dish-desc">Bol de soupe épicée et revigorante</p>
+                            </div>
+                        </div>
+                                                <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=200&q=80" alt="Nems" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Salade César</span>
+                                    <span class="dish-price">5 000 F</span>
+                                </div>
+                                <p class="dish-desc">Blanc de poulet grillé, laitue croquante, croûtons dorés, parmesan et sauce César</p>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&q=80" alt="Salade" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Salade Composée Nirvana</span>
+                                    <span class="dish-price">5 000 F</span>
+                                </div>
+                                <p class="dish-desc">Laitue, maïs, oeuf, avocat, tomate et carotte pour une fraîcheur équilibrée</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-new">Nouveau</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METS D'AFRIQUE -->
+            <div class="category-card" data-category="terroir" onclick="toggleCategory(this)">
+                <div class="category-header">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="Plats du terroir" class="category-image">
+                    <div class="category-overlay">
+                        <span class="category-number">03</span>
+                        <h3 class="category-name">METS D'AFRIQUE</h3>
+                        <span class="category-count">4 plats</span>
+                    </div>
+                    <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="dishes-container">
+                    <div class="dishes-grid">
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=200&q=80" alt="Mantindjan" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">N’dolé</span>
+                                    <span class="dish-price">8 000 F</span>
+                                </div>
+                                <p class="dish-desc">Feuilles de Ndolé, arachides et viande</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=200&q=80" alt="Moyo" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Tchieboudienne </span>
+                                    <span class="dish-price">8 000 F</span>
+                                </div>
+                                <p class="dish-desc">Poisson, riz et légumes</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-new">Nouveau</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=200&q=80" alt="Akassa" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">I Kedjenou poulet </span>
+                                    <span class="dish-price">8 000 F</span>
+                                </div>
+                                <p class="dish-desc">Poulet mijoté aux légumes et épices</p>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=200&q=80" alt="Telibo" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Couscous</span>
+                                    <span class="dish-price">8 000 F</span>
+                                </div>
+                                <p class="dish-desc">Couscous garni d’agneau tendre et légumes frais</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- PLATS DU TERROIR -->
+            <div class="category-card" data-category="terroir" onclick="toggleCategory(this)">
+                <div class="category-header">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="Plats du terroir" class="category-image">
+                    <div class="category-overlay">
+                        <span class="category-number">02</span>
+                        <h3 class="category-name">Plats du terroir</h3>
+                        <span class="category-count">5 plats</span>
+                    </div>
+                    <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="dishes-container">
+                    <div class="dishes-grid">
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=200&q=80" alt="Mantindjan" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Sauces royales accompagnées de pâtes de maïs ou de pâtes de cossettes d’ignames</span>
+                                    <span class="dish-price">6 000 F</span>
+                                </div>
+                                <p class="dish-desc">crincri, Assrokouin, Gombo, Mantindjan</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=200&q=80" alt="Moyo" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Moyo poisson ou poulet </span>
+                                    <span class="dish-price">7 000 F</span>
+                                </div>
+                                <p class="dish-desc">Poisson ou poulet, accompagné d'Amiwo, Piron ou Akassa</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-new">Nouveau</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=200&q=80" alt="Akassa" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Atassi</span>
+                                    <span class="dish-price">6 000 F</span>
+                                </div>
+                                <p class="dish-desc">Riz & haricots, poisson et friture - un plat complet et savoureux</p>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=200&q=80" alt="Telibo" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Igname pilée et ses sauces</span>
+                                    <span class="dish-price">6 000 F</span>
+                                </div>
+                                <p class="dish-desc">Igname pilée servie avec sauce arachides, sésame, Tchayo, aubergines ou Gorona</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                                                <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=200&q=80" alt="Crin-crin" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Sauces tomates </span>
+                                    <span class="dish-price">6 000 F</span>
+                                </div>
+                                <p class="dish-desc">Poisson frais, Blôkôtô ou Viande de mouton, servis 
+en sauce tomate épicée ( Riz ou une pâte au choix )</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- GRILLADES & CLASSIQUES -->
+            <div class="category-card" data-category="grillades" onclick="toggleCategory(this)">
+                <div class="category-header">
+                    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=80" alt="Grillades" class="category-image">
+                    <div class="category-overlay">
+                        <span class="category-number">04</span>
+                        <h3 class="category-name">Grillades & classiques</h3>
+                        <span class="category-count">4 plats</span>
+                    </div>
+                    <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="dishes-container">
+                    <div class="dishes-grid">
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=200&q=80" alt="Poisson braisé" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Poisson du jour braisé </span>
+                                    <span class="dish-price">7 000 F</span>
+                                </div>
+                                <p class="dish-desc">(sole, bar, dorade ou Tilapia)</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&q=80" alt="Filet" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Poulet braisé  </span>
+                                    <span class="dish-price">6 000 F</span>
+                                </div>
+                                <p class="dish-desc">Mariné aux épices locales Suya (mouton ou poulet) </p>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=200&q=80" alt="Steak" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Brochette de bœuf</span>
+                                    <span class="dish-price">6 000 F</span>
+                                </div>
+                                <p class="dish-desc">Boeuf tendre, sauce au poivre, frites</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-new">Nouveau</span>
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=200&q=80" alt="Poulet" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Poulet roti</span>
+                                    <span class="dish-price">7 500 F</span>
+                                </div>
+                                <p class="dish-desc">Poulet entier, herbes de Provence, purée</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DECOUVERTES METS DU MONDE -->
+            <div class="category-card" data-category="grillades" onclick="toggleCategory(this)">
+                <div class="category-header">
+                    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=80" alt="Grillades" class="category-image">
+                    <div class="category-overlay">
+                        <span class="category-number">05</span>
+                        <h3 class="category-name">A la découverte des mets du monde</h3>
+                        <span class="category-count">7 plats</span>
+                    </div>
+                    <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="dishes-container">
+                    <div class="dishes-grid">
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=200&q=80" alt="Poisson braisé" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Entrées </span>
+                                    <span class="dish-price">7 000 F</span>
+                                </div>
+                                <p class="dish-desc">Salade d’avocat crevettes </p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=200&q=80" alt="Poisson braisé" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Salade de saumon fumé </span>
+                                    <span class="dish-price">7 000 F</span>
+                                </div>
+                                <p class="dish-desc">Saumon fumé sur un lit de salade fraîche </p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&q=80" alt="Filet" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Steak </span>
+                                    <span class="dish-price">9 000 F</span>
+                                </div>
+                                <p class="dish-desc">Frites classique avec sauce au poivre </p>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=200&q=80" alt="Steak" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Côtelettes d’agneau</span>
+                                    <span class="dish-price">9 000 F</span>
+                                </div>
+                                <p class="dish-desc">Avec légumes sautés à l’ail</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-new">Nouveau</span>
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=200&q=80" alt="Poulet" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Poissons & Fruits de mer</span>
+                                    <span class="dish-price">9 000 F</span>
+                                </div>
+                                <p class="dish-desc">Filets de poisson grillés avec pommes de terre sautées</p>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=200&q=80" alt="Poulet" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Tagliatelles aux fruits de mer</span>
+                                    <span class="dish-price">12 000 F</span>
+                                </div>
+                                <p class="dish-desc">Sauce crémeuse</p>
+                            </div>
+                        </div>
+                                                <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=200&q=80" alt="Poulet" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Soupe de fruits de mer épicés</span>
+                                    <span class="dish-price">13 000 F</span>
+                                </div>
+                                <p class="dish-desc">Crevettes, calamars et gambas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESSERTS -->
+            <div class="category-card" data-category="desserts" onclick="toggleCategory(this)">
+                <div class="category-header">
+                    <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600&q=80" alt="Desserts" class="category-image">
+                    <div class="category-overlay">
+                        <span class="category-number">06</span>
+                        <h3 class="category-name">Desserts</h3>
+                        <span class="category-count">4 plats</span>
+                    </div>
+                    <div class="category-arrow"><i class="fas fa-chevron-down"></i></div>
+                </div>
+                <div class="dishes-container">
+                    <div class="dishes-grid">
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=200&q=80" alt="Crème caramel" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Boule de glace </span>
+                                    <span class="dish-price">4 000 F</span>
+                                </div>
+                                <p class="dish-desc">Boule de glace au sodabi</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-chef">Chef's choice</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=200&q=80" alt="Fondant" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Sorbet à la mangue</span>
+                                    <span class="dish-price">4 000 F</span>
+                                </div>
+                                <p class="dish-desc">Chocolat noir 70%, coeur coulant, glace vanille</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-special">Special</span>
+                                    <span class="dish-badge badge-new">Nouveau</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?w=200&q=80" alt="Fruits" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Ananas flambés</span>
+                                    <span class="dish-price">4 000 F</span>
+                                </div>
+                                <p class="dish-desc">Ananas, mangue, papaye, citron vert</p>
+                            </div>
+                        </div>
+                        <div class="dish-card">
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=200&q=80" alt="Douceurs" class="dish-image">
+                            <div class="dish-info">
+                                <div class="dish-header-row">
+                                    <span class="dish-name">Moelleux au chocolat</span>
+                                    <span class="dish-price">4 000 F</span>
+                                </div>
+                                <p class="dish-desc">Fondant et servi tiède</p>
+                                <div class="dish-badges">
+                                    <span class="dish-badge badge-new">Nouveau</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+<div class="menu-cta">
+    <button class="btn btn-primary" onclick="openCommandModal()">
+        <i class="fab fa-whatsapp"></i> Lancez une Commande
+    </button>
+</div>
+    </section>
+
+
+        <!-- SECTION GALERIE -->
+    <section class="section-galerie" id="galerie">
+        <div class="section-header">
+            <span class="section-label">Galerie</span>
+            <h2 class="section-title">Galerie <em>gourmande</em></h2>
+            <p class="section-subtitle">Quelques saveurs à découvrir sur place ou à commander.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Beignets de crevettes"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&q=80" alt="Samoussas"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600&q=80" alt="Plat du terroir"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Table dressée"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=600&q=80" alt="Fondant au chocolat"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=600&q=80" alt="Steak frites"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600&q=80" alt="Nems"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1470124182917-cc6e71b22ecc?w=600&q=80" alt="Crème caramel"></div>
+        </div>
+    </section>
+
+        <!-- SECTION PROGRAMME -->
+    <section class="section-programme" id="programme">
+        <div class="section-header">
+            <span class="section-label">Agenda</span>
+            <h2 class="section-title">Programme de la <em>semaine</em></h2>
+            <p class="section-subtitle">Un programme pensé pour manger, chanter, danser et partager.</p>
+        </div>
+        <div class="programme-grid">
+
+            <div class="programme-card">
+                <h3 class="programme-day">Vendredi</h3>
+                <div class="programme-items">
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Karaoké géant</div>
+                            <div class="programme-text-desc">Chantez vos tubes préférés</div>
+                        </div>
+                        <span class="programme-tag">Soirée</span>
+                    </div>
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-headphones-alt"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Animation DJ</div>
+                            <div class="programme-text-desc">Sets en live toute la nuit</div>
+                        </div>
+                        <span class="programme-tag">Musique</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="programme-card">
+                <h3 class="programme-day">Samedi</h3>
+                <div class="programme-items">
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Karaoké</div>
+                            <div class="programme-text-desc">Vos classiques du week-end</div>
+                        </div>
+                        <span class="programme-tag">Soirée</span>
+                    </div>
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Soirée rétro</div>
+                            <div class="programme-text-desc">Les hits qui ne meurent jamais</div>
+                        </div>
+                        <span class="programme-tag">Rétro</span>
+                    </div>
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-compact-disc"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Animation DJ</div>
+                            <div class="programme-text-desc">Ambiance club garantie</div>
+                        </div>
+                        <span class="programme-tag">Club</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="programme-card">
+                <h3 class="programme-day">Dimanche</h3>
+                <div class="programme-items">
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Brunch du Terroir</div>
+                            <div class="programme-text-desc">Buffet gourmand & convivial</div>
+                        </div>
+                        <span class="programme-tag">Repas</span>
+                    </div>
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Instant Kids</div>
+                            <div class="programme-text-desc">Jeux & encadrement enfants</div>
+                        </div>
+                        <span class="programme-tag">Famille</span>
+                    </div>
+                    <div class="programme-item">
+                        <div class="programme-illustration">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <div class="programme-text">
+                            <div class="programme-text-title">Jeux & divertissements</div>
+                            <div class="programme-text-desc">Animations pour tous les âges</div>
+                        </div>
+                        <span class="programme-tag">Fun</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+        <!-- SECTION ÉVÉNEMENTS -->
+    <section class="section-evenements" id="evenements">
+        <div class="section-header">
+            <span class="section-label">Privatisation</span>
+            <h2 class="section-title">Vos événements au <em>Nirvana</em></h2>
+            <p class="section-subtitle">Nous accueillons et organisons vos événements privés jusqu'à 100 personnes.</p>
+        </div>
+
+        <div class="events-grid">
+
+            <div class="event-video-card">
+                <div class="video-container" onclick="playVideo(this)">
+                    <span class="video-badge">Famille</span>
+                    <video loop muted playsinline preload="none">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-children-playing-in-a-bouncy-castle-4697-large.mp4" type="video/mp4">
+                    </video>
+                    <img src="https://images.unsplash.com/photo-1530103862676-de3c9a59aa38?w=600&q=80" alt="Instant Kids" class="video-cover">
+                    <div class="video-play-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-info">
+                    <span class="event-tag">Famille</span>
+                    <h3 class="event-title">Instant Kids</h3>
+                    <p class="event-text">Un moment de détente pour les parents et de divertissement pour les enfants. Structure gonflable, jeux et encadrement.</p>
+                    <a href="https://wa.me/2290163020202?text=Bonjour,+je+souhaite+réserver+un+Instant+Kids" class="event-cta" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Réserver
+                    </a>
+                </div>
+            </div>
+
+            <div class="event-video-card">
+                <div class="video-container" onclick="playVideo(this)">
+                    <span class="video-badge">Soirée</span>
+                    <video loop muted playsinline preload="none">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-friends-singing-karaoke-at-a-party-4338-large.mp4" type="video/mp4">
+                    </video>
+                    <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=600&q=80" alt="Karaoké" class="video-cover">
+                    <div class="video-play-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-info">
+                    <span class="event-tag">Soirée</span>
+                    <h3 class="event-title">Karaoké & Soirées privées</h3>
+                    <p class="event-text">Chantez, dansez et célébrez dans une ambiance feutrée ou festive selon vos envies. DJ, karaoké, lumières.</p>
+                    <a href="https://wa.me/2290163020202?text=Bonjour,+je+souhaite+réserver+une+soirée+privée" class="event-cta" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Réserver
+                    </a>
+                </div>
+            </div>
+
+            <div class="event-video-card">
+                <div class="video-container" onclick="playVideo(this)">
+                    <span class="video-badge">Gastronomie</span>
+                    <video loop muted playsinline preload="none">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-hands-preparing-a-salad-42866-large.mp4" type="video/mp4">
+                    </video>
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Brunch" class="video-cover">
+                    <div class="video-play-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-info">
+                    <span class="event-tag">Gastronomie</span>
+                    <h3 class="event-title">Brunch du Terroir</h3>
+                    <p class="event-text">Buffet gourmand alliant saveurs locales et créations maison. Un rendez-vous dominical incontournable.</p>
+                    <a href="https://wa.me/2290163020202?text=Bonjour,+je+souhaite+réserver+pour+le+brunch" class="event-cta" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Réserver
+                    </a>
+                </div>
+            </div>
+
+            <div class="event-video-card">
+                <div class="video-container" onclick="playVideo(this)">
+                    <span class="video-badge">Célébration</span>
+                    <video loop muted playsinline preload="none">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-birthday-cake-with-lit-candles-4667-large.mp4" type="video/mp4">
+                    </video>
+                    <img src="https://images.unsplash.com/photo-1530103862676-de3c9a59aa38?w=600&q=80" alt="Anniversaire" class="video-cover">
+                    <div class="video-play-overlay">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="event-info">
+                    <span class="event-tag">Célébration</span>
+                    <h3 class="event-title">Anniversaires & Fêtes</h3>
+                    <p class="event-text">Organisez votre anniversaire, votre EVJF/EVG ou toute célébration dans un cadre élégant et convivial.</p>
+                    <a href="https://wa.me/2290163020202?text=Bonjour,+je+souhaite+organiser+un+anniversaire" class="event-cta" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Réserver
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="service-box">
+            <div class="service-icon">
+                <i class="fas fa-concierge-bell"></i>
+            </div>
+            <h3 class="service-box-title">Service traiteur</h3>
+            <p class="service-box-text">Vous choisissez le thème, nous nous occupons du repas, de l'ambiance et de l'organisation. Sur mesure et sans stress.</p>
+        </div>
+
+    </section>
+
+        <!-- SECTION AVIS CLIENTS -->
+    <section class="section-avis" id="avis">
+        <div class="section-header">
+            <span class="section-label">Témoignages</span>
+            <h2 class="section-title">Avis <em>clients</em></h2>
+            <p class="section-subtitle">Ce que nos clients disent de leur expérience au Nirvana.</p>
+        </div>
+
+        <div class="avis-grid">
+
+            <div class="avis-card">
+                <span class="avis-quote-mark">"</span>
+                <div class="avis-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="avis-text">Un cadre magnifique, une cuisine savoureuse et un accueil chaleureux. Le salon privé est parfait pour les réunions d'affaires en toute intimité.</p>
+                <div class="avis-author">
+                    <div class="avis-avatar">AM</div>
+                    <div class="avis-info">
+                        <div class="avis-name">Amélie M.</div>
+                        <div class="avis-date">Il y a 2 semaines</div>
+                        <div class="avis-verified"><i class="fas fa-check-circle"></i> Client vérifié</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="avis-card">
+                <span class="avis-quote-mark">"</span>
+                <div class="avis-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="avis-text">Le salon privé est parfait pour les réunions et les repas d'affaires. Service impeccable, je recommande vivement à tous les professionnels de Cotonou.</p>
+                <div class="avis-author">
+                    <div class="avis-avatar">JD</div>
+                    <div class="avis-info">
+                        <div class="avis-name">Jean D.</div>
+                        <div class="avis-date">Il y a 1 mois</div>
+                        <div class="avis-verified"><i class="fas fa-check-circle"></i> Client vérifié</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="avis-card">
+                <span class="avis-quote-mark">"</span>
+                <div class="avis-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="avis-text">Le karaoké du week-end est devenu notre rendez-vous préféré entre amis. Ambiance folle, plats délicieux et staff au top ! On revient chaque samedi.</p>
+                <div class="avis-author">
+                    <div class="avis-avatar">SK</div>
+                    <div class="avis-info">
+                        <div class="avis-name">Sarah K.</div>
+                        <div class="avis-date">Il y a 3 semaines</div>
+                        <div class="avis-verified"><i class="fas fa-check-circle"></i> Client vérifié</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="avis-card">
+                <span class="avis-quote-mark">"</span>
+                <div class="avis-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="avis-text">Le brunch du dimanche est exceptionnel ! Des saveurs authentiques, un cadre élégant et une ambiance familiale parfaite. Mes enfants adorent l'Instant Kids.</p>
+                <div class="avis-author">
+                    <div class="avis-avatar">MO</div>
+                    <div class="avis-info">
+                        <div class="avis-name">Marie O.</div>
+                        <div class="avis-date">Il y a 5 jours</div>
+                        <div class="avis-verified"><i class="fas fa-check-circle"></i> Client vérifié</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+        <!-- MODAL DE COMMANDE -->
+    <div class="modal-command-overlay" id="commandModal">
+        <div class="modal-command-container">
+            <button class="modal-command-close" onclick="closeCommandModal()" aria-label="Fermer">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <h2 class="modal-command-title">Passer une commande</h2>
+            <p class="modal-command-subtitle">Remplissez le formulaire et nous préparons votre commande.</p>
+
+            <form class="modal-command-form" id="commandForm" onsubmit="submitCommand(event)">
+                <!-- Nom complet -->
+                <div class="form-group">
+                    <label for="cmdFullName">Nom complet <span class="required">*</span></label>
+                    <input type="text" id="cmdFullName" name="nom" placeholder="Votre nom et prénom" required>
+                </div>
+
+                <!-- WhatsApp -->
+                <div class="form-group">
+                    <label for="cmdWhatsapp">Numéro WhatsApp <span class="required">*</span></label>
+                    <input type="tel" id="cmdWhatsapp" name="whatsapp" placeholder="Ex: 01 63 02 02 02" required>
+                </div>
+
+                <!-- Catégorie -->
+                <div class="form-group">
+                    <label for="cmdCategory">Catégorie <span class="required">*</span></label>
+                    <select id="cmdCategory" name="categorie" required onchange="updatePlats()">
+                        <option value="">Sélectionnez une catégorie...</option>
+                        <option value="Entrees">Entrées</option>
+                        <option value="Mets d'Afrique">Mets d'Afrique</option>
+                        <option value="Plats du terroir">Plats du terroir</option>
+                        <option value="Grillades & classiques">Grillades & classiques</option>
+                        <option value="A la découverte des mets du monde">À la découverte des mets du monde</option>
+                        <option value="Desserts">Desserts</option>
+                    </select>
+                </div>
+
+                <!-- Plat -->
+                <div class="form-group">
+                    <label for="cmdPlat">Plat <span class="required">*</span></label>
+                    <select id="cmdPlat" name="plat" required>
+                        <option value="">Sélectionnez d'abord une catégorie</option>
+                    </select>
+                </div>
+
+                <!-- Quantité -->
+                <div class="form-group">
+                    <label for="cmdQuantite">Quantité <span class="required">*</span></label>
+                    <input type="number" id="cmdQuantite" name="quantite" placeholder="Ex: 2" min="1" max="20" required>
+                </div>
+
+                <!-- Instructions spéciales -->
+                <div class="form-group">
+                    <label for="cmdInstructions">Instructions spéciales</label>
+                    <textarea id="cmdInstructions" name="instructions" rows="3" placeholder="Précisions sur votre commande (allergies, préférences, etc.)" style="padding: 0.75rem 1rem; border: 1.5px solid var(--gray-200); border-radius: 10px; font-family: 'Inter', sans-serif; font-size: 0.95rem; color: var(--gray-900); background: var(--white); transition: var(--transition); outline: none; width: 100%; resize: vertical;"></textarea>
+                </div>
+
+                <button type="submit" class="form-submit-btn">
+                    <i class="fab fa-whatsapp"></i> Envoyer la commande
+                </button>
+            </form>
+        </div>
+    </div>
+        <!-- BOUTON WHATSAPP FLOTTANT -->
+    <a href="https://wa.me/2290163020202" class="whatsapp-float" id="whatsappFloat" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <!-- FOOTER AVEC BACKGROUND -->
+    <footer class="footer">
+        <!-- Image de fond avec flou -->
+        <div class="footer-bg"></div>
+
+        <div class="footer-inner">
+
+            <div class="footer-logo">
+                <img src="https://via.placeholder.com/120x60/D90429/ffffff?text=Le+NIRVANA" alt="Le Nirvana" class="footer-logo-img">
+            </div>
+
+            <div class="footer-name">Le Nirvana</div>
+            <div class="footer-tagline">Restaurant & Lounge — État de sérénité totale</div>
+
+            <div class="footer-social">
+                <a href="https://wa.me/2290163020202" class="whatsapp-icon" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+
+            <div class="footer-location">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Fidjrossè, 4<sup>e</sup> rue à droite après le carrefour BOA</span>
+            </div>
+
+            <a href="https://wa.me/2290163020202" class="footer-contact-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> Contactez-nous
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p class="footer-copyright">
+                © 2026 Le Nirvana Restaurant. Tous droits réservés. — 
+                <a href="#">Mentions légales</a>
+            </p>
+        </div>
+    </footer>
+    <!-- <script>
+
+    </script> -->
+
+</body>
+</html>
